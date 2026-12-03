@@ -1,0 +1,54 @@
+{
+  "name": "open-meteo-marine-waves-mcp",
+  "version": "1.0.0",
+  "description": "Live Open-Meteo Marine Weather API over MCP for wave height forecasts, swell conditions, sea surface temperature, ocean currents, and offshore wave risk assessment.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/open-meteo-marine-waves-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/open-meteo-marine-waves-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/open-meteo-marine-waves-mcp/",
+  "bin": {
+    "open-meteo-marine-waves-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "open-meteo",
+    "marine-weather",
+    "oceanography",
+    "waves",
+    "swell",
+    "offshore",
+    "cloudflare-workers"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/open-meteo-marine-waves-mcp",
+  "title": "Open-Meteo Marine Waves MCP",
+  "description": "Live marine wave forecasts, swell conditions, sea surface temperature, ocean currents, and offshore wave risk.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/open-meteo-marine-waves-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/open-meteo-marine-waves-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://open-meteo-marine-waves-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
